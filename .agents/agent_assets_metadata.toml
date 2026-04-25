@@ -1,0 +1,157 @@
+uploads = []
+
+[[generated]]
+id = "ShhpQmNXHPueYr98XCgCh"
+uri = "file://attached_assets/generated_images/generated_image.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "j7nQdqEn7eV0-aDkUm-JV"
+uri = "file://artifacts/casino/public/casino/games/puertas-del-olimpo.png"
+type = "image"
+title = "puertas-del-olimpo"
+
+[[generated]]
+id = "7pt6JkE3NktkpXiclyvH-"
+uri = "file://artifacts/casino/public/casino/games/explosion-de-gemas.png"
+type = "image"
+title = "explosion-de-gemas"
+
+[[generated]]
+id = "zh_tXQ7Xu4dwh6IUP7d6P"
+uri = "file://artifacts/casino/public/casino/games/lobo-dorado.png"
+type = "image"
+title = "lobo-dorado"
+
+[[generated]]
+id = "OiMBMC4xNs-6aiCCsxOk9"
+uri = "file://artifacts/casino/public/casino/games/festival-del-dragon.png"
+type = "image"
+title = "festival-del-dragon"
+
+[[generated]]
+id = "FBo2hCf6fTKFWcR5_zs8T"
+uri = "file://artifacts/casino/public/casino/games/siete-de-la-suerte.png"
+type = "image"
+title = "siete-de-la-suerte"
+
+[[generated]]
+id = "yROxbh3a0wfDFiKEH4V6U"
+uri = "file://artifacts/casino/public/casino/games/tesoro-pirata.png"
+type = "image"
+title = "tesoro-pirata"
+
+[[generated]]
+id = "UxdsWmP6Mdaej54rfqxas"
+uri = "file://artifacts/casino/public/casino/games/faraones-de-oro.png"
+type = "image"
+title = "faraones-de-oro"
+
+[[generated]]
+id = "qp_M14rkp1JIjnZLoHrDt"
+uri = "file://artifacts/casino/public/casino/games/atlantida.png"
+type = "image"
+title = "atlantida"
+
+[[generated]]
+id = "X96ElNFAB0Toj-jSHnujQ"
+uri = "file://artifacts/casino/public/casino/games/festin-mexicano.png"
+type = "image"
+title = "festin-mexicano"
+
+[[generated]]
+id = "DB1NMr9JWQ27xiFr31Uj7"
+uri = "file://artifacts/casino/public/casino/games/frutas-tropicales.png"
+type = "image"
+title = "frutas-tropicales"
+
+[[generated]]
+id = "jJKErwWOrYqFrRaGakZVt"
+uri = "file://artifacts/casino/public/casino/symbols/sandia.png"
+type = "image"
+title = "watermelon"
+
+[[generated]]
+id = "siIwOFNe4jIa4Ks75_850"
+uri = "file://artifacts/casino/public/casino/symbols/piramide.png"
+type = "image"
+title = "pyramid"
+
+[[generated]]
+id = "_dJxlsw_SPbmMeugVA_8W"
+uri = "file://artifacts/casino/public/casino/symbols/faraon.png"
+type = "image"
+title = "pharaoh"
+
+[[generated]]
+id = "SRL9kNo07amDgey-rrQRP"
+uri = "file://artifacts/casino/public/casino/symbols/escarabajo.png"
+type = "image"
+title = "scarab"
+
+[[generated]]
+id = "W7znxPiz1Cg6NkFNnvL9W"
+uri = "file://artifacts/casino/public/casino/symbols/chile.png"
+type = "image"
+title = "chili"
+
+[[generated]]
+id = "j8Mz74DhhpcvbSvCkiJeF"
+uri = "file://artifacts/casino/public/casino/symbols/taco.png"
+type = "image"
+title = "taco"
+
+[[generated]]
+id = "oJ7vFo8nFOXQFAj5dhgxT"
+uri = "file://artifacts/casino/public/casino/symbols/pez.png"
+type = "image"
+title = "fish"
+
+[[generated]]
+id = "dJCJtM7duCQaiVFT-9EFS"
+uri = "file://artifacts/casino/public/casino/symbols/sirena.png"
+type = "image"
+title = "mermaid"
+
+[[generated]]
+id = "biwHDJVULgXVCakcLchFS"
+uri = "file://artifacts/casino/public/casino/symbols/tridente.png"
+type = "image"
+title = "trident"
+
+[[generated]]
+id = "EmjgOtzzgUtn0E8BErnRx"
+uri = "file://artifacts/casino/public/casino/symbols/perla.png"
+type = "image"
+title = "pearl"
+
+[[generated]]
+id = "2mo3sjfBeIha2i33-WDJY"
+uri = "file://artifacts/casino/public/casino/symbols/burrito.png"
+type = "image"
+title = "burrito"
+
+[[outputs]]
+id = "de3V9peI3Pvd8wJn86WFY"
+uri = "file://attached_assets/stock_images/stock_image.jpg"
+type = "image"
+title = "tropical fruits pineapple watermelon mango colorful"
+
+[[outputs]]
+id = "rLzm-YR50MENuDfw23fho"
+uri = "file://attached_assets/stock_images/watermelon_symbol_1.jpg"
+type = "image"
+title = "single watermelon slice triangle isolated on black or dark background, vibrant red, minimal"
+
+[[outputs]]
+id = "n6rMKPQv9cYmColzwQg6W"
+uri = "file://attached_assets/stock_images/watermelon_symbol_2.jpg"
+type = "image"
+title = "single watermelon slice triangle isolated on black or dark background, vibrant red, minimal"
+
+[[outputs]]
+id = "T1jzi-OGkGLth9DOaUKll"
+uri = "file://attached_assets/stock_images/watermelon_symbol_3.jpg"
+type = "image"
+title = "single watermelon slice triangle isolated on black or dark background, vibrant red, minimal"
